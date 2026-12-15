@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Chakra_Petch, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { ThemeProvider } from "@/components/ui/shared/theme-provider";
 
 const heading = Chakra_Petch({
   subsets: ["latin"],
@@ -23,11 +24,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" suppressHydrationWarning>
-      <body
-        className={`${heading.variable} ${body.variable} ${mono.variable} font-sans antialiased`}
-      >
-        {children}
-      </body>
+      <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
+        <body
+          className={`${heading.variable} ${body.variable} ${mono.variable} font-sans antialiased`}
+        >
+          {children}
+        </body>
+      </ThemeProvider>
     </html>
   );
 }
