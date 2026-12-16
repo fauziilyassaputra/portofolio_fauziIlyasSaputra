@@ -16,7 +16,6 @@ export const metadata: Metadata = {
   description:
     "Portofolio fullstack developer: Next.js, Laravel, Supabase, MySQL.",
 };
-
 export default function RootLayout({
   children,
 }: {
@@ -24,13 +23,17 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" suppressHydrationWarning>
-      <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
-        <body
-          className={`${heading.variable} ${body.variable} ${mono.variable} font-sans antialiased`}
+      <body
+        className={`${heading.variable} ${body.variable} ${mono.variable} font-sans antialiased`}
+      >
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem={false}
         >
           {children}
-        </body>
-      </ThemeProvider>
+        </ThemeProvider>
+      </body>
     </html>
   );
 }
