@@ -1,17 +1,15 @@
 import { Footer } from "@/components/ui/components/layout/footer";
 import { Navbar } from "@/components/ui/components/layout/navbar";
+import { About } from "@/components/ui/components/sections/about";
+import { Hero } from "@/components/ui/components/sections/hero";
 
 export default function Home() {
   return (
     <>
       <Navbar />
       <main>
-        <section id="home" className="min-h-screen">
-          {/* Hero */}
-        </section>
-        <section id="about" className="min-h-screen">
-          {/* About */}
-        </section>
+        <Hero />
+        <About />
         <section id="projects" className="min-h-screen">
           {/* Projects */}
         </section>
