@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Chakra_Petch, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/ui/shared/theme-provider";
+import { ThemeProvider } from "@/components/shared/theme-provider";
 
 const heading = Chakra_Petch({
   subsets: ["latin"],

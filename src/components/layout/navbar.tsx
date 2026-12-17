@@ -1,8 +1,8 @@
 import { NAV_ITEMS } from "@/data/nav";
 import Link from "next/link";
-import { ThemeToggle } from "../../shared/theme-toggle";
-import { Sheet, SheetClose, SheetContent, SheetTrigger } from "../../sheet";
-import { Button } from "../../button";
+import { ThemeToggle } from "../shared/theme-toggle";
+import { Sheet, SheetClose, SheetContent, SheetTrigger } from "../ui/sheet";
+import { Button } from "../ui/button";
 import { Menu } from "lucide-react";
 
 export function Navbar() {

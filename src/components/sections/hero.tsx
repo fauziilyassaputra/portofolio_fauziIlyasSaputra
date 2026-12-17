@@ -1,8 +1,8 @@
 import { SITE_CONFIG } from "@/data/site-config";
-import { Button } from "../../button";
 import Link from "next/link";
 import { ArrowRight, FileDown } from "lucide-react";
 import Image from "next/image";
+import { Button } from "../ui/button";
 
 export function Hero() {
   return (

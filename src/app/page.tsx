@@ -1,7 +1,9 @@
-import { Footer } from "@/components/ui/components/layout/footer";
-import { Navbar } from "@/components/ui/components/layout/navbar";
-import { About } from "@/components/ui/components/sections/about";
-import { Hero } from "@/components/ui/components/sections/hero";
+import { Footer } from "@/components/layout/footer";
+import { Navbar } from "@/components/layout/navbar";
+import { About } from "@/components/sections/about";
+import { Experience } from "@/components/sections/experience";
+import { Hero } from "@/components/sections/hero";
+import { Projects } from "@/components/sections/projects";
 
 export default function Home() {
   return (
@@ -10,12 +12,8 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <section id="projects" className="min-h-screen">
-          {/* Projects */}
-        </section>
-        <section id="experience" className="min-h-screen">
-          {/* Experience */}
-        </section>
+        <Projects />
+        <Experience />
         <section id="contact" className="min-h-screen">
           {/* Contact */}
         </section>

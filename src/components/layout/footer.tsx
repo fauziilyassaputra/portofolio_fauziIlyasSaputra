@@ -1,7 +1,7 @@
 import { SOCIAL_LINKS } from "@/data/nav";
 import Link from "next/link";
 import { Mail } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "../../shared/brand-icon";
+import { GithubIcon, LinkedinIcon } from "../shared/brand-icon";
 
 export function Footer() {
   return (
