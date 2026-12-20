@@ -15,6 +15,36 @@ export const metadata: Metadata = {
   title: "Fauzi Ilyas Saputra | Fullstack Developer",
   description:
     "Portofolio fullstack developer: Next.js, Laravel, Supabase, MySQL.",
+  keywords: [
+    "Fauzi Ilyas Saputra",
+    "Fullstack Developer",
+    "Next.js Developer",
+    "Portfolio Developer Indonesia",
+  ],
+  authors: [{ name: "Fauzi Ilyas Saputra" }],
+  openGraph: {
+    title: "Fauzi Ilyas Saputra | Fullstack Web Developer",
+    description:
+      "Portofolio proyek fullstack: POS Coffee Shop System dan Warehouse Inventory System.",
+    url: "https://portofoliofauziilyassaputra.vercel.app",
+    siteName: "Fauzi Ilyas Saputra Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Fauzi Ilyas Saputra - Fullstack Web Developer",
+      },
+    ],
+    locale: "id_ID",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Fauzi Ilyas Saputra | Fullstack Web Developer",
+    description: "Portofolio proyek fullstack: Next.js, Supabase, Laravel.",
+    images: ["/og-image.png"],
+  },
 };
 export default function RootLayout({
   children,
