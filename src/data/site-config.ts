@@ -11,7 +11,7 @@ export const SITE_CONFIG = {
   role: "Fullstack Web Developer",
   tagline: "Membangun dan merawat website bisnis dari database sampai tampilan",
   heroDescription:
-    "Mahasiswa Computer Science dengan pengalaman proyek nyata membangun sisrem bisnis end-to-end — mulai dari POS, manajemen inventaris, hingga sistem operasional, menggunakan Next.js, Supabase, dan Laravel.",
+    "Mahasiswa Computer Science dengan pengalaman proyek nyata membangun sistem bisnis end-to-end — mulai dari POS, manajemen inventaris, hingga sistem operasional, menggunakan Next.js, Supabase, dan Laravel.",
   cvUrl: "/cv.pdf",
   profileImage: "/images/my-profile.jpg",
   bio: [
