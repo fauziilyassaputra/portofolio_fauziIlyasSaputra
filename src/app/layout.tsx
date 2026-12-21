@@ -12,6 +12,9 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  ),
   title: "Fauzi Ilyas Saputra | Fullstack Developer",
   description:
     "Portofolio fullstack developer: Next.js, Laravel, Supabase, MySQL.",
