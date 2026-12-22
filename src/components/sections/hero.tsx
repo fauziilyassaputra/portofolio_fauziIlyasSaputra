@@ -45,14 +45,14 @@ export function Hero() {
               nativeButton={false}
               className="rounded-none border-2 font-mono text-xs border- uppercase tracking-wider hover:bg-foreground hover:text-background"
               render={
-                <Link
+                <a
                   href={SITE_CONFIG.cvUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <FileDown className="mr-2 h-4 w-4" />
                   Unduh CV
-                </Link>
+                </a>
               }
             ></Button>
           </div>

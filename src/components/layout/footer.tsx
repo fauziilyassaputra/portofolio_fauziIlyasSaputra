@@ -19,7 +19,7 @@ export function Footer() {
             </p>
           </div>
           <div className="flex items-center gap-4">
-            <Link
+            <a
               href={SOCIAL_LINKS.github}
               target="_blank"
               rel="nooper noreferrer"
@@ -27,8 +27,8 @@ export function Footer() {
               aria-label="GitHub"
             >
               <GithubIcon className="h-4 w-4" />
-            </Link>
-            <Link
+            </a>
+            <a
               href={SOCIAL_LINKS.linkedin}
               target="_blank"
               rel="nooper noreferrer"
@@ -36,8 +36,8 @@ export function Footer() {
               aria-label="LinkedIn"
             >
               <LinkedinIcon className="h-4 w-4" />
-            </Link>
-            <Link
+            </a>
+            <a
               href={SOCIAL_LINKS.email}
               target="_blank"
               rel="nooper noreferrer"
@@ -45,7 +45,7 @@ export function Footer() {
               aria-label="email"
             >
               <Mail className="h-4 w-4" />
-            </Link>
+            </a>
           </div>
         </div>
         <p>@ 2026 Fauzi Ilyas Saputra = Built with Next.js & Tailwind CSS</p>

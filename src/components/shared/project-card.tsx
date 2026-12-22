@@ -82,13 +82,9 @@ export function ProjectCard({
                 size="sm"
                 className="rounded-none border-border font-mono text-[11px] uppercase tracking-wider hover:border-primary hover:bg-primary hover:text-primary-foreground"
                 render={
-                  <Link
-                    href={link.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
+                  <a href={link.url} target="_blank" rel="noopener noreferrer">
                     <Icon className="mr-1.5 h-3.5 w-3.5" /> {link.label}
-                  </Link>
+                  </a>
                 }
               />
             );

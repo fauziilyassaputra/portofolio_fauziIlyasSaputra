@@ -49,9 +49,9 @@ export function Contact() {
               size="lg"
               className="clip-corner mt-8  rounded-none font-mono text-xs uppercase tracking-wider"
               render={
-                <Link href={SOCIAL_LINKS.email}>
+                <a href={SOCIAL_LINKS.email}>
                   Kirim Email <ArrowUpRight className="ml-2 h-4 w-4" />
-                </Link>
+                </a>
               }
             />
           </div>
