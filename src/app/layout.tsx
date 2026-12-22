@@ -54,6 +54,8 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const url = process.env.NEXT_PUBLIC_SITE_URL;
+  print(URL(url));
   return (
     <html lang="id" suppressHydrationWarning>
       <body
